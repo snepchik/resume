@@ -1,0 +1,102 @@
+﻿body {
+    font-family: 'Open Sans', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f9fafb;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+}
+
+h1, h2 {
+    font-family: 'Montserrat', sans-serif;
+    margin-bottom: 10px;
+}
+
+h1 {
+    font-size: 32px;
+    color: #1a3d51;
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 30px;
+    color: #384250;
+}
+
+p, li {
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+.contact {
+    margin-bottom: 20px;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #e88973;
+    color: white;
+    padding: 6px 12px;
+    margin: 4px;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+body.dark {
+    background-color: #111927;
+    color: #f3f4f6;
+}
+
+    body.dark .container {
+        background-color: #1f2a37;
+        box-shadow: 0 0 10px rgba(255,255,255,0.05);
+    }
+
+    body.dark .skills span {
+        background-color: #384250;
+    }
+
+.photo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+    .photo img {
+        width: 150px;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 50%;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+.hobbies {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+    .hobbies li {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+.languages {
+    padding-left: 20px;
+    margin-top: 10px;
+}
+
+    .languages li {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
